@@ -99,7 +99,7 @@ For inquiries or collaboration opportunities:
 🌐 [LinkedIn - Majid AlShehri](https://www.linkedin.com/in/majid-alshehri-42001a312/)
 🌐 [LinkedIn - Nawaf Alfify](https://www.linkedin.com/in/nawaf-alfify-8382a9368/)
 🌐 [LinkedIn - Nouf Alhothly](https://www.linkedin.com/in/nouf-alhothly/)
-🌐 [LinkedIn - Majid AlShehri](https://www.linkedin.com/in/rawaf-alnajjar-899b18263/)
+🌐 [LinkedIn - Rawaf Alnajjar](https://www.linkedin.com/in/rawaf-alnajjar-899b18263/)
 
 
 
